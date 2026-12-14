@@ -1,3 +1,5 @@
+Just an AI slop version that I want to experiment with.
+
 ```bash
 //Linux
 ./scripts/clean.sh   //Clean Build
